@@ -318,6 +318,8 @@ Marketing to people who hate marketing.
 - [North Star Metric Guide](https://www.amplitude.com/blog/north-star-metric) - Amplitude
 - [B2B Marketing Attribution: A Practical Guide for SaaS Companies](https://www.poweredbysearch.com/blog/b2b-marketing-attribution) - Powered by Search
   How to build attribution systems that account for organic and paid channels, with a single source of truth.
+- [Influencer CPM by Follower Tier](https://www.nolyn.ai/case-studies/influencer-cpm-by-follower-tier) - Nolyn
+  Combines published creator fees with observed median views to estimate cost per thousand views across TikTok, Instagram Reels and YouTube Shorts.
 - [Marketing Attribution Models: The Ultimate Guide for 2026](https://improvado.io/blog/marketing-attribution-models) - Improvado
   Single-touch vs multi-touch vs data-driven, with sales cycle length as the key variable.
 - [A Quick Guide to Marketing Attribution](https://amplitude.com/explore/digital-marketing/marketing-attribution-guide) - Amplitude
