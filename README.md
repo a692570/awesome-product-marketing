@@ -309,6 +309,8 @@ Marketing to people who hate marketing.
   Comprehensive index of developer-focused newsletters for sponsorship and audience research.
 - [Awesome Newsletters (Developer Section)](https://github.com/zudochkin/awesome-newsletters) - zudochkin
   GitHub repo of curated developer newsletters organized by programming language and topic.
+- [Software Engineering Newsletters](https://b2binfluencer.marketing/newsletters/topic/software-engineering/) - B2B Influencers
+  Find engineering newsletters by subject and check which brands have sponsored them. Use those examples to shortlist publications before asking for a media kit.
 
 ## Metrics, Analytics & Attribution
 
