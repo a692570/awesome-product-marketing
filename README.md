@@ -340,6 +340,7 @@ The tools that show up again and again in working PMM stacks.
 - [Highspot](https://www.highspot.com) - sales enablement content management
 - [Seismic](https://seismic.com) - sales enablement at scale
 - [Gong](https://www.gong.io) - call intelligence, win/loss data
+- [Autotouch AI](https://www.autotouch.ai) - AI-first B2B sales engagement with Research Tables, 5-provider contact enrichment, multichannel outreach (email, LinkedIn, parallel dialer), and 2-way Attio/HubSpot CRM sync
 - [Klue](https://www.klue.com) - competitive enablement
 - [Crayon](https://www.crayon.co) - competitive intelligence
 - [Ahrefs](https://ahrefs.com) - SEO and content research
