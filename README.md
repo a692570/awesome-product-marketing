@@ -89,8 +89,8 @@ How AI changes the practice of product marketing itself: agent-friendly content,
   The proposed standard for agent-readable websites. Like robots.txt for AI. 844K+ sites have adopted it. Google merged a check into Lighthouse in April 2026.
 - [Agent Ready](https://agent-ready.dev) - Agent Ready
   Scan any website against the Vercel Agent Readability Spec and llmstxt.org standard. Get actionable fixes in seconds. 15 site-wide + 23 per-page checks.
-- [AX Design Standard](https://axd.ax) - AX Community
-  Open reference standard for designing products and websites that AI agents can navigate. Covers discovery, parsing, and action protocols.
+- [Agent Experience Design (AX)](https://axd.md) - AX, open source on GitHub
+  Open standard for designing websites and web apps that AI agents can use. Principles, anti-patterns, and an audit you can run on your own site.
 
 ## Market & Competitive Intelligence
 
@@ -177,8 +177,8 @@ Battle cards, decks, training, and the hard work of making reps say the right th
   Canonical enterprise sales qualification methodology: Metrics, Economic buyer, Decision criteria, Decision process, Identify pain, Champion. Companion to BANT for complex deals.
 - [PreSales Collective](https://www.presalescollective.com/slack) - PreSales Collective
   Free Slack community for sales engineers, SE leaders, and SE ICs. Largest pre-sales community, volunteer-run.
-- [Discovery Call Cheat Sheet](https://www.gong.io/wp-content/uploads/2021/05/Discovery-Cheat-Sheet_2.3.pdf) - Gong Labs
-  One-pager on what high-performing discovery calls do differently, pulled from Gong's analysis of millions of sales calls.
+- [The Ultimate Discovery Call Checklist](https://www.gong.io/resources/guides/discovery-call-checklist) - Gong
+  What Gong found in more than 519,000 recorded calls: how many questions to ask, when to ask them, and how much to talk.
 
 ## Content & Thought Leadership
 
@@ -230,8 +230,8 @@ Battle cards, decks, training, and the hard work of making reps say the right th
   How AI coding tools change dev marketing, with 2026 Cursor $2B ARR and Claude Code market share data.
 - [Tokenmaxxing: How Top Builders Use AI To Do The Work Of 400 Engineers](https://www.ycombinator.com/library/Pa-tokenmaxxing-how-top-builders-use-ai-to-do-the-work-of-400-engineers) - Y Combinator
   YC practitioner writeup on how top builders use AI to multiply output. Cited in Lenny's podcast with Anthropic's Dianne Penn as the framing for how AI reshapes the dev team and the dev buyer.
-- [Build in Public: The Complete Playbook for SaaS Founders](https://www.vibrantsnap.com/blog/build-in-public-complete-guide-founders) - Vibrantsnap
-  18 months of building in public, analysis of 50+ founders' BIP journeys, and revenue data. What to share, when to share it, and how to turn BIP content into signups. SaaS founders who build in public grow audiences 3x faster.
+- [Building in Public: What to Share at Which Stage of Your Journey](https://thebootstrappedfounder.com/building-in-public-what-to-share-at-which-stage-of-your-journey/) - Arvid Kahl, The Bootstrapped Founder
+  What to share at each of five stages, from preparation to growth, and what to keep to yourself (November 2021).
 
 ## Customer Evidence & Stories
 
@@ -272,8 +272,8 @@ Marketing to people who hate marketing.
   6000-word practitioner guide covering positioning, awareness, and differentiation for dev tools.
 - [Heavybit Journal](https://www.heavybit.com/library) - Heavybit
   DevTools-focused content from an accelerator built for the category.
-- [On Developer Marketing](https://leerob.substack.com/p/on-developer-marketing) - Lee Robinson
-  Vercel/Cursor practitioner on what actually works in dev marketing (May 2024).
+- [On Developer Marketing](https://leerob.com/developer-marketing) - Lee Robinson
+  Vercel/Cursor practitioner on what actually works in dev marketing.
 - [Dev Tool Marketing for Early-Stage Startups: Lessons Learned from PostHog](https://posthog.com/founders/dev-marketing-for-startups) - PostHog
   First-principles dev marketing lessons from a profitable open source dev tool, written by the team that shipped them.
 - [I Interviewed 100 DevTools Founders and This Is What I Learned](https://blog.scalingdevtools.com/i-interviewed-100-devtools-founders/) - Jack Bridger
@@ -354,7 +354,6 @@ The tools that show up again and again in working PMM stacks.
 - [Grammarly](https://www.grammarly.com) - editing at scale
 - [Common Room](https://www.commonroom.io/) - community intelligence platform aggregating dev engagement signals across GitHub, Slack, Discord, Twitter. Used by PostHog, Snowflake for dark-funnel account mapping.
 - [PostHog](https://posthog.com/) - open source product analytics with feature flags and A/B testing. The default analytics stack for dev-focused PLG companies.
-- [Stainless](https://www.stainless.com/) - SDK generation tool used by OpenAI, Cloudflare, and LangChain for typed client SDKs.
 - [Speakeasy](https://www.speakeasy.com/) - SDK generation from OpenAPI specs. Used by API-first companies to ship idiomatic client libraries.
 - [DX](https://getdx.com/) - survey platform for measuring developer experience and engineering productivity. Used by Spotify, Verizon, Walmart.
 - [Developer Marketing Examples](https://mktto.dev/examples) - Flo Merian
@@ -489,7 +488,7 @@ Public marketing handbooks from developer-focused companies. The best way to lea
 
 ### Product & Discovery
 
-- 📕 [Inspired: How to Create Tech Products Customers Love](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507) - Marty Cagan
+- 📕 [Inspired: How to Create Tech Products Customers Love](https://www.svpg.com/books/inspired-how-to-create-tech-products-customers-love-2nd-edition/) - Marty Cagan
   Product thinking for anyone adjacent to product. PMMs especially.
 - 📕 [The Mom Test: How to Talk to Customers](https://www.amazon.com/Mom-Test-customers-business-everyone/dp/B01H4G2J1U) - Rob Fitzpatrick
   Discovery interviews that do not lie to you.
