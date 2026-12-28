@@ -248,6 +248,8 @@ Battle cards, decks, training, and the hard work of making reps say the right th
   WTP methodology for SaaS: how to measure it, how to use it for tier design, and why copying competitor prices is the wrong default.
 - [The AI Pricing and Monetization Playbook](https://www.bvp.com/atlas/the-ai-pricing-and-monetization-playbook) - Bessemer Venture Partners
   The definitive guide to pricing AI products: usage-based, outcome-based, token-based, hybrid, and agent pricing. Copilot vs Agent vs AI-enabled Service pricing models. The reference for any PMM pricing an AI product.
+- [Pricing-change verification checklist](https://evidentsignal.com/downloads/pricing-change-verification-checklist.md) - EvidentSignal
+  A manual checklist for comparing billing cadence, included usage, customer eligibility and dated evidence before reporting a competitor pricing change. Helps PMMs distinguish changes to the offer from changes to its display.
 
 ## Developer Marketing
 
@@ -299,6 +301,8 @@ Marketing to people who hate marketing.
 - [North Star Metric Guide](https://www.amplitude.com/blog/north-star-metric) - Amplitude
 - [B2B Marketing Attribution: A Practical Guide for SaaS Companies](https://www.poweredbysearch.com/blog/b2b-marketing-attribution) - Powered by Search
   How to build attribution systems that account for organic and paid channels, with a single source of truth.
+- [Influencer CPM by Follower Tier](https://www.nolyn.ai/case-studies/influencer-cpm-by-follower-tier) - Nolyn
+  Combines published creator fees with observed median views to estimate cost per thousand views across TikTok, Instagram Reels and YouTube Shorts.
 - [Marketing Attribution Models: The Ultimate Guide for 2026](https://improvado.io/blog/marketing-attribution-models) - Improvado
   Single-touch vs multi-touch vs data-driven, with sales cycle length as the key variable.
 - [A Quick Guide to Marketing Attribution](https://amplitude.com/explore/digital-marketing/marketing-attribution-guide) - Amplitude
