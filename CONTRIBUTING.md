@@ -46,3 +46,12 @@ If a PR is not accepted, you will get a reason. If it is accepted, it may be edi
 ## Maintenance
 
 Dead links are audited periodically. If you notice a link is broken, open an issue or a PR with the fix or the removal.
+
+The [landing page](https://a692570.github.io/awesome-product-marketing/) is generated from `README.md`. After a README change is on `main`, switch to the `gh-pages` branch and run:
+
+```bash
+git checkout main -- README.md
+python3 build.py
+```
+
+Then commit both files.
