@@ -2,11 +2,11 @@
 
 # Awesome Product Marketing
 
-A curated and opinionated list of resources for Product Marketing Managers at high-growth and developer-focused companies, updated for the AI era.
+A curated and opinionated list of resources for Product Marketing Managers working in the AI era. Built for dev PMMs, PMMs at AI companies, and PMM leaders whose audience has shifted to developers.
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/a692570/awesome-product-marketing/pulls) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-Positioning &middot; Competitive Intelligence &middot; ICP &amp; Segmentation &middot; Launches &middot; Sales Enablement &middot; Content &middot; Growth &middot; Customer Evidence &middot; Pricing &middot; Developer Marketing &middot; Metrics &middot; Stack &middot; Market Research &middot; Internal Handbooks &middot; Books &middot; Videos &middot; Communities
+Positioning &middot; Competitive Intelligence &middot; ICP &amp; Segmentation &middot; Launches &middot; Sales Enablement &middot; Content &middot; Growth &middot; Customer Evidence &middot; Pricing &middot; Developer Marketing &middot; Metrics &middot; Stack &middot; AI Marketing &middot; Market Research &middot; Internal Handbooks &middot; Books &middot; Videos &middot; Communities
 
 </div>
 
@@ -15,6 +15,7 @@ Positioning &middot; Competitive Intelligence &middot; ICP &amp; Segmentation &m
 ## Contents
 
 - [Positioning & Messaging](#positioning--messaging)
+- [Marketing in the AI Era](#marketing-in-the-ai-era)
 - [Market & Competitive Intelligence](#market--competitive-intelligence)
 - [ICP & Segmentation](#icp--segmentation)
 - [Product Launches](#product-launches)
@@ -24,10 +25,10 @@ Positioning &middot; Competitive Intelligence &middot; ICP &amp; Segmentation &m
 - [Customer Evidence & Stories](#customer-evidence--stories)
 - [Pricing & Packaging](#pricing--packaging)
 - [Developer Marketing](#developer-marketing)
-- [Marketing in the AI Era](#marketing-in-the-ai-era)
 - [Metrics, Analytics & Attribution](#metrics-analytics--attribution)
 - [Tools & Stack](#tools--stack)
 - [Market Research & Developer Surveys](#market-research--developer-surveys)
+- [Templates](#templates)
 - [Internal Handbooks](#internal-handbooks)
 - [Books](#books)
 - [Videos & Talks](#videos--talks)
@@ -42,14 +43,12 @@ The core craft. Everything downstream depends on getting this right.
   April Dunford's framework distilled: competitive alternatives, unique attributes, value, target market, market category, trends.
 - [A Guide to Advanced B2B Positioning](https://www.lennysnewsletter.com/p/a-guide-to-advanced-b2b-positioning) - April Dunford, via Lenny's Newsletter
   April's most recent deep dive on positioning, written for product teams.
-- [What is Product Marketing? The 2026 Guide](https://www.productmarketingalliance.com/what-is-product-marketing/) - Product Marketing Alliance
-  Decent 101 if you are new to the function.
 - [Product Positioning Template & Framework](https://www.productmarketingalliance.com/product-positioning-template-framework) - Product Marketing Alliance
   Downloadable template for articulating how your product uniquely meets customer needs.
 - [A Practical Guide to Creating a Winning Positioning and Messaging Strategy](https://www.productmarketingalliance.com/a-practical-guide-to-creating-a-winning-positioning-and-messaging-strategy) - Product Marketing Alliance
   Full positioning and messaging process walkthrough with templates.
 - [The Pragmatic Framework](https://www.pragmaticinstitute.com/framework/) - Pragmatic Institute
-  The market-value framework most enterprise PMM orgs run on. Know it even if you do not use it.
+  The market-value framework most enterprise PMM orgs run on. Know it because your enterprise buyers run on it, not because it is the default for your dev audience.
 - [The Four Types of Defensibility](https://www.nfx.com/post/the-four-types-of-defensibility/) - NFX (James Currier)
   Foundational moats article. Used by PMMs when articulating defensibility in messaging or to sales.
 - [Selling to the Enterprise: Crafting Product Narratives](https://staysaasy.com/product/2021/08/29/narratives-in-enterprise-saas.html) - StaySaaSy
@@ -58,6 +57,34 @@ The core craft. Everything downstream depends on getting this right.
 ### Messaging frameworks
 
 - [Value Prop Canvas](https://www.strategyzer.com/canvas/value-proposition-canvas) - Strategyzer
+  Standard VPC. Useful as a starting point, but dev buyers rarely care about canvas exercises, they care about whether your thing works in their stack.
+
+## Marketing in the AI Era
+
+How AI changes the practice of product marketing itself: agent-friendly content, AI-native GTM motions, answer-engine optimization, and the new developer buying behavior. When buyers ask AI assistants for recommendations instead of searching Google, your product needs to show up in the answer. That is prompt-level visibility, not SEO.
+
+- [The GTM for Developer Tools Is Breaking in Two Places at Once](https://newsletter.thelongcommit.com/p/the-gtm-for-developer-tools-is-breaking) - Juan Cruz Martinez, The Long Commit
+  How Cursor/Claude Code agent-picks-the-SDK behavior breaks traditional dev-tool GTM (May 2026). The canonical piece on this shift.
+- [AI Coding Tool Marketing: How to Reach Developers in the Cursor and Copilot Era](https://business.daily.dev/resources/ai-coding-tool-marketing-how-to-reach-developers-cursor-copilot-era) - Daniela Torres, daily.dev
+  How AI coding tools change dev marketing, with 2026 Cursor $2B ARR and Claude Code market share data.
+- [Nine Emerging Developer Patterns for the AI Era](https://a16z.com/nine-emerging-developer-patterns-for-the-ai-era) - Yoko Li, a16z
+  How AI changes developer behavior and what that means for dev marketing (May 2025).
+- [How Marc Lou Made His Entire SaaS Readable by AI Agents](https://x.com/marclou/status/2076687096279171344) - Marc Lou, X
+  Added 8,831 URLs to his sitemap, set text/plain content-type headers, and 24 hours later ChatGPT could fetch them. The new distribution surface is agent fetch, not human browse.
+- [The New PMM Stack: How AI Fits Across Research, Positioning, and GTM](https://www.productmarketingalliance.com/the-new-pmm-stack) - Jay Cameron, Product Marketing Alliance
+  Framework for where AI belongs in the PMM workflow: signal, speed, and scale. Human for meaning. The clearest breakdown of AI-enabled product marketing roles.
+- [How To Create a Killer Go-To-Market Strategy for your AI Product](https://www.youtube.com/watch?v=r96qDzfC7Jk) - TK Kader
+  GTM positioning for AI products: copilot, prediction engine, and agent. The Iron Man suit metaphor and how to position AI features so buyers understand the value.
+- [Agent Readability: A Specification for AI-Optimized Websites](https://vercel.com/kb/guide/agent-readability-spec) - Vercel
+  Vercel's spec for making websites parseable by AI agents. Covers llms.txt, markdown mirrors, content negotiation, structured data. 844K+ sites have adopted llms.txt. Google merged a check into Lighthouse in April 2026. This is the new distribution surface.
+- [AI-Native vs AI-Bolted-On: The 2026 Buyer Playbook](https://www.saasmag.com/ai-native-vs-ai-bolted-on) - SaaS Mag
+  How to tell AI-native products from AI-wrapped SaaS. Margin is the honest signal: AI product gross margins sit at 52% vs 80% for pure SaaS. The buyer framework PMMs need when competitors claim "AI-powered" and mean a summarization sidebar.
+- [llms.txt](https://llmstxt.org) - Jeremy Howard, Answer.AI
+  The proposed standard for agent-readable websites. Like robots.txt for AI. 844K+ sites have adopted it. Google merged a check into Lighthouse in April 2026.
+- [Agent Ready](https://agent-ready.dev) - Agent Ready
+  Scan any website against the Vercel Agent Readability Spec and llmstxt.org standard. Get actionable fixes in seconds. 15 site-wide + 23 per-page checks.
+- [Agent Experience Design (AX)](https://axd.md) - AX, open source on GitHub
+  Open standard for designing websites and web apps that AI agents can use. Principles, anti-patterns, and an audit you can run on your own site.
 
 ## Market & Competitive Intelligence
 
@@ -87,8 +114,8 @@ Build ICP from observed buying behavior, not from brainstormed segmentation.
   Practical ICP definition and build guide.
 - [How to Create an Ideal Customer Profile: Step-by-Step Guide](https://hginsights.com/blog/how-to-create-an-ideal-customer-profile-icp/) - HG Insights
   Firmographics, technographics, behavioral traits, and the review cadence.
-- [The Many Flavors of Developer-Focused Software](https://openviewpartners.com/blog/flavors-developer-focused-software) - OpenView
-  Taxonomy of dev-focused software by GTM motion. Useful ICP framework for any PMM segmenting dev buyers.
+- [Open Source to PLG: A Winning Strategy for Developer Tool Companies](https://www.productmarketingalliance.com/developer-marketing/open-source-to-plg) - Steffi Li, Product Marketing Alliance
+  Taxonomy of dev-focused software by GTM motion: open source, PLG, and sales-led. Useful ICP framework for any PMM segmenting dev buyers.
 
 ## Product Launches
 
@@ -96,13 +123,34 @@ Build ICP from observed buying behavior, not from brainstormed segmentation.
   Stage-by-stage guide covering positioning, messaging, and challenges.
 - [How to Successfully Launch on Product Hunt](https://www.lennysnewsletter.com/p/how-to-successfully-launch-on-product) - Lenny's Newsletter
   Launch playbook with timing, community building, and day-of strategy.
+- [Product Hunt Launch Guide 2026: Checklist](https://smollaunch.com/guides/launching-on-product-hunt) - Smollaunch
+  Step-by-step PH launch guide with real results: upvotes, signups, conversion rates. Includes waitlist strategy (400+ supporters before launch) and case studies from Dub.co and Lovable AI.
 - [Go To Market Strategy & Planning (Complete Guide)](https://www.reforge.com/blog/go-to-market-strategy-guide) - Reforge
   GTM planning phases: goals, product-market fit assessment, channel strategy, and campaign activity.
 - [YC's Launch Guide](https://www.ycombinator.com/library/6Q-how-to-launch) - Y Combinator
   Read this if you are launching to developers. Short and correct.
+- [Launch HN Instructions](https://news.ycombinator.com/yli.html) - Y Combinator / Hacker News
+  The official guide for Launch HN posts. Be humble, remove signup barriers, drop marketing language. Required reading before posting on HN.
 - [Product Launch Strategy: A Comprehensive Guide for Success](https://www.productboard.com/blog/product-launch-strategy-a-comprehensive-guide-for-success) - Productboard
 - [How We Launch at Supabase](https://supabase.com/blog/supabase-how-we-launch) - Supabase
   Practitioner-written Supabase launch playbook. Highly cited by dev tool founders copying the launch tactic.
+- [Product Launch Plan Template for B2B SaaS](https://discover.gtmplaybook.co/product-launch-plan-template-b2b-saas) - James Doman-Pipe, GTM Playbook
+  Complete B2B SaaS launch framework: cross-functional alignment, success metrics, go/no-go gates, and 30/90-day retrospective template. Written by a PMM practitioner.
+- [Go Viral on X: 5 Levers to 1M+ Views](https://forkoff.xyz/blog/founder-growth/go-viral-on-twitter-2026) - FORKOFF
+  The 5-lever X launch playbook: creative quality, wave-riding, debate-principal tagging, cluster seeding, recap-bait. Full stack hits 1M+ views at 38% first-attempt rate, 71% by attempt three. Data-backed, not generic advice.
+- [Twitter Launch Strategy 2026: Thread Playbook](https://smollaunch.com/guides/twitter-launch-strategy) - Smollaunch
+  Thread hooks, launch sequences, and engagement loops that turn followers into signups. For makers launching on X.
+- [HyperFrames Launches](https://github.com/heygen-com/hyperframes-launches) - HeyGen
+  Open source repo of real launch videos built with HyperFrames. Each subdirectory is a standalone composition you can preview, render, or remix. The reference for code-as-video launch content.
+- [HyperFrames](https://hyperframes.heygen.com/) - HeyGen
+  Compose videos by writing HTML, CSS, and JS. Open source under Apache 2.0. Lets AI agents generate launch videos, demo videos, and product walkthroughs without a timeline editor. CLI tool at [github.com/heygen-com/hyperframes](https://github.com/heygen-com/hyperframes).
+- [Remotion](https://www.remotion.dev/) - Remotion
+  React-based video creation. The veteran code-as-video framework, ~46K GitHub stars. Pairs with HyperFrames for data-driven and template-driven video pipelines.
+- [How to Predict Virality with Meta's TRIBE v2](https://x.com/fuckgrowth/status/2041580077826371733) - f*ckgrowth, X
+  Meta open-sourced TRIBE v2, a brain encoding model trained on 1,000+ hours of fMRI from 720 people. It predicts how 70,000 brain regions light up when watching a video. This thread walks through running a video draft through it, re-editing based on neural engagement data, and getting 221K views. Free Colab notebook, no code required.
+- [The Psychology of Viral Launch Videos](https://x.com/mattepstein/status/2077486346181226800) - Matt Epstein, X
+  Retention rate science, the 3 doubts that make viewers drop, hook structure, and frame-by-frame attention design. From the agency (@shownmedia) behind viral launches for companies that raised billions. Zero paid seeding.
+
 ## Sales Enablement
 
 Battle cards, decks, training, and the hard work of making reps say the right thing.
@@ -113,12 +161,16 @@ Battle cards, decks, training, and the hard work of making reps say the right th
   Community and content for revenue teams. Rebranded from Sales Hacker in 2025.
 - [Competitive Battlecards 101: Product Overview Battlecard Template](https://klue.com/blog/competitive-battlecards-101-product-overview-battlecard) - Klue
   How to build the product overview battlecard with research from public sources and review sites.
-- [Emerging Developer Patterns for the AI Era](https://a16z.com/nine-emerging-developer-patterns-for-the-ai-era) - Yoko Li, a16z
-  Current a16z take on how AI changes developer behavior and what that means for dev marketing (May 2025).
 - [How GitHub Built a $7.5B Sales Machine](https://firstmark.medium.com/setting-up-your-sales-machine-565219192e64) - FirstMark
   Detailed sales machine case study on GitHub's transition from PLG to enterprise, post Microsoft acquisition.
 - [Introducing Enterprise Sales to a Product-Led Growth Organization](https://www.bvp.com/atlas/introducing-enterprise-sales-to-a-product-led-growth-organization) - Bessemer
   Practical guide to layering enterprise sales on PLG. The reference for the most common transition dev-focused companies face.
+- [MEDDIC Sales Qualification Frameworks](https://meddicc.com/meddic-sales-qualification-and-frameworks) - MEDDIC&C
+  Canonical enterprise sales qualification methodology: Metrics, Economic buyer, Decision criteria, Decision process, Identify pain, Champion. Companion to BANT for complex deals.
+- [PreSales Collective](https://www.presalescollective.com/slack) - PreSales Collective
+  Free Slack community for sales engineers, SE leaders, and SE ICs. Largest pre-sales community, volunteer-run.
+- [The Ultimate Discovery Call Checklist](https://www.gong.io/resources/guides/discovery-call-checklist) - Gong
+  What Gong found in more than 519,000 recorded calls: how many questions to ask, when to ask them, and how much to talk.
 
 ## Content & Thought Leadership
 
@@ -152,10 +204,6 @@ Battle cards, decks, training, and the hard work of making reps say the right th
 
 - [Reforge Programs](https://www.reforge.com) - Reforge
   Growth, retention, and PMM tracks built by operators.
-- [Elena Verna's B2B Growth Content](https://www.elenaverna.com) - Elena Verna
-  Growth and B2B PLG thinking from one of the sharpest operators in the field.
-- [The B2B Marketing Lab](https://www.drift.com/blog) - Drift
-  Conversational marketing and pipeline thinking.
 - [The Racecar Growth Framework](https://www.reforge.com/blog/racecar-growth-framework) - Reforge
   Brian Balfour's growth model framework: growth engines, turbo boosts, lubricants, and fuel.
 - [How to Build a Product-Led Growth Strategy](https://productled.com/blog/product-led-growth-strategy-playbook/) - Wes Bush, ProductLed
@@ -166,12 +214,13 @@ Battle cards, decks, training, and the hard work of making reps say the right th
   Definitive benchmarking report on cloud growth to $100M ARR. The reference for SaaS growth ratios PMMs use in board decks.
 - [Community-Led Growth: The Product-Led Growth Expansion Pack](https://corinneriley.medium.com/community-led-growth-the-product-led-growth-expansion-pack-b474ab9a7940) - Corinne Riley
   Canonical CLG article that names community-led growth as the next expansion of PLG.
-- [AI Coding Tool Marketing: How to Reach Developers in the Cursor and Copilot Era](https://business.daily.dev/resources/ai-coding-tool-marketing-how-to-reach-developers-cursor-copilot-era) - Daniela Torres, daily.dev
-  How AI coding tools change dev marketing, with 2026 Cursor $2B ARR and Claude Code market share data.
+- [Tokenmaxxing: How Top Builders Use AI To Do The Work Of 400 Engineers](https://www.ycombinator.com/library/Pa-tokenmaxxing-how-top-builders-use-ai-to-do-the-work-of-400-engineers) - Y Combinator
+  YC practitioner writeup on how top builders use AI to multiply output. Cited in Lenny's podcast with Anthropic's Dianne Penn as the framing for how AI reshapes the dev team and the dev buyer.
+- [Building in Public: What to Share at Which Stage of Your Journey](https://thebootstrappedfounder.com/building-in-public-what-to-share-at-which-stage-of-your-journey/) - Arvid Kahl, The Bootstrapped Founder
+  What to share at each of five stages, from preparation to growth, and what to keep to yourself (November 2021).
 
 ## Customer Evidence & Stories
 
-- [The Anatomy of a Great Customer Story](https://www.drift.com/blog/customer-story) - Drift
 - [G2 Case Studies & Reviews](https://www.g2.com/categories) - G2
   Largest repository of real customer reviews. Mine for proof points and competitive intel.
 - [From Open-Source to Enterprise: How Vercel Built a Product-Led Motion on top of NextJS](https://www.decibel.vc/content/from-open-source-to-enterprise-how-vercel-built-a-product-led-motion) - Decibel VC
@@ -193,6 +242,12 @@ Battle cards, decks, training, and the hard work of making reps say the right th
   B2C, B2B, and enterprise pricing models with API-driven testing.
 - [Where Freemium Thrives and Dies](https://productled.com/freemium-business-model/) - Wes Bush, ProductLed
   Practitioner essay on freemium economics, written by the PLG book author. Useful for pricing page decisions.
+- [The State of Usage-Based Pricing in SaaS](https://www.growthunhinged.com/p/the-state-of-usage-based-pricing) - Kyle Poyar, Growth Unhinged
+  Kyle Poyar's definitive analysis of UBP adoption. The author who put usage-based pricing on the map for SaaS. His Substack is the reference for pricing strategy decisions.
+- [Willingness to Pay: How to Research and Improve It](https://www.paddle.com/resources/willingness-to-pay) - Paddle
+  WTP methodology for SaaS: how to measure it, how to use it for tier design, and why copying competitor prices is the wrong default.
+- [The AI Pricing and Monetization Playbook](https://www.bvp.com/atlas/the-ai-pricing-and-monetization-playbook) - Bessemer Venture Partners
+  The definitive guide to pricing AI products: usage-based, outcome-based, token-based, hybrid, and agent pricing. Copilot vs Agent vs AI-enabled Service pricing models. The reference for any PMM pricing an AI product.
 
 ## Developer Marketing
 
@@ -202,8 +257,8 @@ Marketing to people who hate marketing.
   6000-word practitioner guide covering positioning, awareness, and differentiation for dev tools.
 - [Heavybit Journal](https://www.heavybit.com/library) - Heavybit
   DevTools-focused content from an accelerator built for the category.
-- [On Developer Marketing](https://leerob.substack.com/p/on-developer-marketing) - Lee Robinson
-  Vercel/Cursor practitioner on what actually works in dev marketing (May 2024).
+- [On Developer Marketing](https://leerob.com/developer-marketing) - Lee Robinson
+  Vercel/Cursor practitioner on what actually works in dev marketing.
 - [Dev Tool Marketing for Early-Stage Startups: Lessons Learned from PostHog](https://posthog.com/founders/dev-marketing-for-startups) - PostHog
   First-principles dev marketing lessons from a profitable open source dev tool, written by the team that shipped them.
 - [I Interviewed 100 DevTools Founders and This Is What I Learned](https://blog.scalingdevtools.com/i-interviewed-100-devtools-founders/) - Jack Bridger
@@ -220,16 +275,14 @@ Marketing to people who hate marketing.
   DevRel measurement framework from an Auth0/Okta DevRel practitioner (updated June 2025).
 - [The Developer-Led Landscape (8th Edition)](https://tylerjewell.substack.com/p/developer-led-landscape-software) - Tyler Jewell
   Map of 1,500+ developer-led companies and their GTM patterns (July 2023, latest edition).
-- [State of Developer Relations (2024 Report)](https://www.stateofdeveloperrelations.com/2024devrelreport) - DevRel.Agency
-  11th annual practitioner survey of DevRel programs with budget, headcount, and metric benchmarks. The only systematic data source on DevRel salaries and structure.
-- [The GTM for Developer Tools Is Breaking in Two Places at Once](https://newsletter.thelongcommit.com/p/the-gtm-for-developer-tools-is-breaking) - Juan Cruz Martinez, The Long Commit
-  How Cursor/Claude Code agent-picks-the-SDK behavior breaks traditional dev-tool GTM (May 2026).
+- [What Claude Code Actually Chooses](https://amplifying.ai/research/claude-code-picks/report) - Amplifying
+  Data report on which tools Claude Code picks across 20 categories. Agents build, not buy, in 12 of 20 categories. The competitive intel layer for the agent-picks-the-SDK problem.
+- [Agent Journey Map: Designing Software for AI Agents](https://www.leoniemonigatti.com/blog/agent-experience.html) - Leonie Monigatti
+  First practitioner framework for Agent Experience (AX). Five-stage journey map: Discover, Evaluate, Onboard, Integrate, Advocate. Extends DX thinking to when the user is an AI agent (March 2026).
 - [How to Build a Developer-Led GTM Strategy in 2026](https://hackmamba.io/developer-marketing/gtm-strategy-for-devtools) - Mohammed Tahir, Hackmamba
-  Hybrid GTM and modern B2D sales motions for 2026.
+  Hybrid GTM and modern B2D sales motions for 2026, including AI-native pipeline paths.
 - [Building Vibrant Developer Communities](https://www.heavybit.com/library/blog/building-vibrant-developer-communities/) - Heavybit
   Panel of DevRel experts on building and maintaining active developer communities.
-- [Swag for Devs](https://github.com/swapagarwal/swag-for-dev) - Swap Agarwal
-  Curated list of verified swag opportunities for developers. Useful for event marketing and community campaigns.
 
 ### Developer Newsletter Discovery
 
@@ -237,27 +290,6 @@ Marketing to people who hate marketing.
   Comprehensive index of developer-focused newsletters for sponsorship and audience research.
 - [Awesome Newsletters (Developer Section)](https://github.com/zudochkin/awesome-newsletters) - zudochkin
   GitHub repo of curated developer newsletters organized by programming language and topic.
-
-## Marketing in the AI Era
-
-How AI changes the practice of product marketing itself: agent-friendly content, AI-native GTM motions, answer-engine optimization, and the new developer buying behavior.
-
-- [The GTM for Developer Tools Is Breaking in Two Places at Once](https://newsletter.thelongcommit.com/p/the-gtm-for-developer-tools-is-breaking) - Juan Cruz Martinez, The Long Commit
-  How Cursor/Claude Code agent-picks-the-SDK behavior breaks traditional dev-tool GTM (May 2026). The canonical piece on this shift.
-- [AI Coding Tool Marketing: How to Reach Developers in the Cursor and Copilot Era](https://business.daily.dev/resources/ai-coding-tool-marketing-how-to-reach-developers-cursor-copilot-era) - Daniela Torres, daily.dev
-  How AI coding tools change dev marketing, with 2026 Cursor $2B ARR and Claude Code market share data.
-- [How to Optimize Your Content for AI Search Visibility (GEO / AEO)](https://www.lumar.io/blog/best-practice/how-to-optimize-your-content-for-ai-search-visibility-geo-aeo) - Lumar
-  GEO/AEO playbook for ChatGPT, Perplexity, Google AI Overviews with 26 expert contributors.
-- [Google's New AI Search Guide: AEO and GEO Are Still SEO](https://www.searchenginejournal.com/googles-new-ai-search-guide-calls-aeo-and-geo-still-seo/575026) - Search Engine Journal
-  Google's official position on AI search optimization and what tactics to ignore.
-- [Nine Emerging Developer Patterns for the AI Era](https://a16z.com/nine-emerging-developer-patterns-for-the-ai-era) - Yoko Li, a16z
-  How AI changes developer behavior and what that means for dev marketing (May 2025).
-- [How to Build a Developer-Led GTM Strategy in 2026](https://hackmamba.io/developer-marketing/gtm-strategy-for-devtools) - Mohammed Tahir, Hackmamba
-  Hybrid GTM and modern B2D sales motions for 2026, including AI-native pipeline paths.
-- [How Marc Lou Made His Entire SaaS Readable by AI Agents](https://x.com/marclou/status/2076687096279171344) - Marc Lou, X
-  Added 8,831 URLs to his sitemap, set text/plain content-type headers, and 24 hours later ChatGPT could fetch them. The new distribution surface is agent fetch, not human browse.
-- [Prompt Engineering For Visibility: 2026 Brand Guide](https://www.trysight.ai/blog/prompt-engineering-for-visibility) - Sight AI
-  How to shape how AI language models perceive and recommend your brand. Different from SEO, which optimizes for crawlers, not conversational AI.
 
 ## Metrics, Analytics & Attribution
 
@@ -289,8 +321,6 @@ The tools that show up again and again in working PMM stacks.
 - [Highspot](https://www.highspot.com) - sales enablement content management
 - [Seismic](https://seismic.com) - sales enablement at scale
 - [Gong](https://www.gong.io) - call intelligence, win/loss data
-- [Klue](https://www.klue.com) - competitive enablement
-- [Crayon](https://www.crayon.co) - competitive intelligence
 - [Ahrefs](https://ahrefs.com) - SEO and content research
 - [SEMrush](https://www.semrush.com) - competitive SEO and ad research
 - [Google Ads](https://ads.google.com) - paid search and display
@@ -303,11 +333,23 @@ The tools that show up again and again in working PMM stacks.
 - [Grammarly](https://www.grammarly.com) - editing at scale
 - [Common Room](https://www.commonroom.io/) - community intelligence platform aggregating dev engagement signals across GitHub, Slack, Discord, Twitter. Used by PostHog, Snowflake for dark-funnel account mapping.
 - [PostHog](https://posthog.com/) - open source product analytics with feature flags and A/B testing. The default analytics stack for dev-focused PLG companies.
-- [Stainless](https://www.stainless.com/) - SDK generation tool used by OpenAI, Cloudflare, and LangChain for typed client SDKs.
 - [Speakeasy](https://www.speakeasy.com/) - SDK generation from OpenAPI specs. Used by API-first companies to ship idiomatic client libraries.
 - [DX](https://getdx.com/) - survey platform for measuring developer experience and engineering productivity. Used by Spotify, Verizon, Walmart.
 - [Developer Marketing Examples](https://mktto.dev/examples) - Flo Merian
   Curated swipe file of real developer marketing campaigns and landing pages.
+- [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) - Anthropic
+  Open standard for connecting AI assistants to external tools and data. PMMs use MCP servers to give agents access to CRMs, analytics, and content systems.
+- [Corey Haines Marketing Skills](https://github.com/coreyhaines31/marketingskills) - Corey Haines
+  AI agent skills for marketing tasks: conversion optimization, copywriting, SEO, analytics, and growth engineering. Built for Claude Code and Cursor.
+
+### Agent and AI-Native Marketing Tools
+
+- [MCP Server Directory](https://mcpmarket.com/) - MCP Market
+  Discover MCP servers that connect AI agents to your favorite tools. Browse by category for marketing, analytics, and CRM integrations.
+- [Awesome Agent Skills](https://github.com/linny006/awesome-agent-skills) - linny006
+  Curated list of AI agent skills with automated daily testing and rating. Covers marketing, coding, research, and productivity skills.
+- [Best Marketing Skills GitHub Repos 2026](https://www.hyperfx.ai/blog/best-marketing-skills-github-repos-2026) - HyperFX
+  Operator-grade comparison of 8 marketing skill repos for AI agents, ranked by coverage, install count, and Claude Code / Cursor / Codex compatibility.
 
 ### Developer Advertising Platforms
 
@@ -374,9 +416,24 @@ Data sources for understanding developer audiences, tools, and trends.
 - [DORA State of DevOps Report](https://dora.dev) - Google
   Annual research on DevOps practices, team performance, and software delivery metrics.
 - [State of Developer Relations (2024 Report)](https://www.stateofdeveloperrelations.com/2024devrelreport) - DevRel.Agency
-  11th annual practitioner survey of DevRel programs with budget, headcount, and metric benchmarks.
+  11th annual practitioner survey of DevRel programs with budget, headcount, and metric benchmarks. The only systematic data source on DevRel salaries and structure.
 - [State of CSS](https://stateofcss.com) - Sacha Greif and contributors
   Annual survey on CSS features, tooling, and developer preferences.
+
+## Templates
+
+Ready-to-use PMM templates from Abhishek Sharma (PMM, Telnyx). Built on real workflows, not theoretical frameworks. Each integrates methods from the [FullFunnel B2B Marketing playbook](https://fullfunnel.substack.com) (Andrei Zinkevich) and practical positioning work at Telnyx.
+
+| Template | What it produces | When to use |
+|---|---|---|
+| [positioning-doc.md](templates/positioning-doc.md) | Complete positioning document | Before any launch, content, or sales enablement work |
+| [launch-checklist.md](templates/launch-checklist.md) | Structured launch plan with pre/launch/post phases | When shipping a new product or feature |
+| [abm-campaign-packet.md](templates/abm-campaign-packet.md) | Full ABM campaign packet with account prioritization and measurement | When building an account-based marketing motion |
+| [battle-card.md](templates/battle-card.md) | One-page competitive battle card for sales reps | When reps need ammunition against a specific competitor |
+| [messaging-framework.md](templates/messaging-framework.md) | 10-section messaging reference doc | When the team needs a single source of truth for product messaging |
+| [content-angles.md](templates/content-angles.md) | Differentiated content angles that pass a quality gate | When planning content and need angles that stand out |
+
+These templates draw from April Dunford's positioning framework (extended with enterprise buying realities), FullFunnel's ABM playbook (cluster targeting, 3-list prioritization, signal-based strategy, measurement framework), and real PMM practice at a developer-focused infrastructure company.
 
 ## Internal Handbooks
 
@@ -388,6 +445,8 @@ Public marketing handbooks from developer-focused companies. The best way to lea
   How a profitable open source dev tool runs marketing. Covers content, growth, and experiments.
 - [Resend's Handbook](https://resend.com/handbook) - Resend
   How a modern developer-first email API company operates publicly.
+- [Sourcegraph Product Marketing Handbook](https://github.com/sourcegraph/handbook/blob/main/content/departments/marketing/product-marketing/index.md) - Sourcegraph
+  Public PMM handbook from a dev tool company. Covers team structure, developer vs decision-maker audience split, launch tiers, and GTM templates. Archived but still a strong reference.
 
 ## Books
 
@@ -408,7 +467,7 @@ Public marketing handbooks from developer-focused companies. The best way to lea
 
 ### Product & Discovery
 
-- 📕 [Inspired: How to Create Tech Products Customers Love](https://www.amazon.com/INSPIRED-Create-Tech-Products-Customers/dp/1119387507) - Marty Cagan
+- 📕 [Inspired: How to Create Tech Products Customers Love](https://www.svpg.com/books/inspired-how-to-create-tech-products-customers-love-2nd-edition/) - Marty Cagan
   Product thinking for anyone adjacent to product. PMMs especially.
 - 📕 [The Mom Test: How to Talk to Customers](https://www.amazon.com/Mom-Test-customers-business-everyone/dp/B01H4G2J1U) - Rob Fitzpatrick
   Discovery interviews that do not lie to you.
@@ -423,6 +482,12 @@ Public marketing handbooks from developer-focused companies. The best way to lea
   How the best reps win. Sales enablement foundations.
 - 📕 [SPIN Selling](https://www.amazon.com/dp/0070511136) - Neil Rackham
   The original research on question-based selling. Old, still useful.
+- 📕 [Mastering Technical Sales: The Sales Engineer's Handbook](https://www.amazon.com/Mastering-Technical-Sales-Professional-Development/dp/1630818720) - John Care
+  The canonical presales / SE handbook. 4th edition (2026) covers cloud, XaaS, virtual demos, and modern SE management.
+- 📕 [Great Demo! How To Create And Execute Stunning Software Demonstrations](https://www.amazon.com/Great-Demo-Stunning-Software-Demonstrations/dp/059534559X) - Peter Cohan
+  The only demo methodology validated by studies of thousands of demos. Situation slide, peeling the onion, "Do The Last Thing First." Workshop at greatdemo.com.
+- 📕 [Doing Discovery: The Single Most Important Element of Software Sales Success](https://www.amazon.com/Doing-Discovery-Important-Enablement-Processes/dp/B0B8RJK4C2) - Peter Cohan
+  Companion to Great Demo! on the discovery side. The vendor perceived as doing superior discovery has a competitive advantage.
 
 ### Growth & Demand
 
@@ -481,10 +546,17 @@ Public marketing handbooks from developer-focused companies. The best way to lea
 
 ## Videos & Talks
 
+### Positioning & Messaging
+
+- [Obviously Awesome: How to Nail Product Positioning](https://www.youtube.com/watch?v=ZLi5q7Ln1jE) - April Dunford, Traction Conf 2019
+  The canonical positioning talk. Dunford walks through her methodology with real repositioning examples. Watch this before reading the book.
+
 ### Developer Marketing
 
 - [Developer Marketing at Auth0](https://www.youtube.com/watch?v=_mfkJI-jahg) - Gonto (Martin Gontovnikoff)
   Canonical Auth0 developer marketing talk. Auth0's dev marketing motion is widely copied.
+- [Anthropic's First Technical PM on Token Maxing, the Jagged Edge, and Living in the Future](https://www.lennysnewsletter.com/p/anthropics-first-technical-pm-on) - Dianne Penn, Lenny's Podcast
+  How Anthropic built the eval-driven development loop, the Claude coding pivot, "evals as PRDs," and the "Claude 8 test" for forward compatibility. The most-cited 2026 product podcast on building for agents (July 2026).
 - [On Developer Marketing (YouTube Interview)](https://www.youtube.com/watch?v=MWwH-12N5TA) - Lee Robinson, interviewed by Peter Yang
   Vercel/Cursor practitioner deep dive on dev marketing tactics (Aug 2024).
 - [DevRelCon Talk Library](https://www.youtube.com/channel/UCabc3QtCLKsNeTOx9cqDSlQ) - DevRelCon / Hoopy
@@ -497,6 +569,8 @@ Public marketing handbooks from developer-focused companies. The best way to lea
   Woodward built GitHub's DevRel program. This is the buildout talk from the inside.
 - [Activating Developers to Drive Your Advocacy Program](https://www.youtube.com/watch?v=xUbUV46DZEM) - Brian Douglas
   GitHub's Brian Douglas on building advocacy programs that turn users into evangelists.
+- [The Marketing Engineer](https://podcasts.apple.com/us/podcast/the-marketing-engineer/id1896897707) - Profound
+  Podcast for marketers who build. Practitioners who pair creativity with systems thinking. Episodes with Matt Swulinski (Wispr Flow), Reema Batta (Figma), Holly Chen (Samsara). Launched June 2026.
 
 ### Developer Experience
 
@@ -516,6 +590,8 @@ Public marketing handbooks from developer-focused companies. The best way to lea
 
 - [Aligning DevRel and Sales for Growth: Q&A with Twilio CMO Sara Varni](https://www.heavybit.com/library/blog/aligning-devrel-and-sales-for-growth-qa-twilio-cmo-sara-varni/) - Heavybit Library
   Twilio CMO on the hardest integration problem for any dev-focused company: DevRel and sales alignment.
+- [30 Minutes to President's Club](https://podcasts.apple.com/lv/podcast/30-minutes-to-presidents-club-no-nonsense-sales/id1510861233) - Armand Farrokh, Nick Cegelski, Mark Kosoglow
+  The #1 sales podcast. 30-minute tactical episodes from top sellers at Gong, Outreach, Slack. For PMMs who need to understand what sales actually does so enablement hits.
 
 ### Content Marketing
 
@@ -528,8 +604,6 @@ Public marketing handbooks from developer-focused companies. The best way to lea
   The largest PMM community. Templates, certifications, Slack.
 - [Lenny's Newsletter](https://www.lennysnewsletter.com) - Lenny Rachitsky
   The newsletter product and growth people actually open.
-- [Reforge](https://www.reforge.com) - Reforge
-  Operator-built programs. PMM track is strong.
 - [Pavilion](https://www.pavilion.com) - Pavilion
   Revenue and GTM community.
 - [MarketingProfs](https://www.marketingprofs.com) - MarketingProfs
@@ -538,10 +612,8 @@ Public marketing handbooks from developer-focused companies. The best way to lea
   Operator interviews, consistently high quality.
 - [a16z Blog](https://a16z.com) - Andreessen Horowitz
   Market framing and future-facing takes.
-- [Drift Blog](https://www.drift.com/blog) - Drift
-  Conversational marketing and pipeline.
 - [Elena Verna](https://www.elenaverna.com) - Elena Verna
-  B2B growth and PLG.
+  Growth and B2B PLG thinking from one of the sharpest operators in the field.
 - [DevRel Collective (Slack)](https://devrelcollective.fun/) - DevRel Collective
   Long-running DevRel Slack community. Open source tools list curated by the community.
 - [Write the Docs](https://www.writethedocs.org/) - Write the Docs
@@ -562,16 +634,16 @@ Public marketing handbooks from developer-focused companies. The best way to lea
   Newsletter for engineering managers and technical leaders. Useful for PMMs building content for engineering managers as a buyer persona.
 - [Developer Markepear Newsletter](https://www.developermarkepear.com/) - Flo Merian
   Newsletter with real developer marketing campaign breakdowns. The closest thing to a swipe file subscription for B2D marketers.
-
-## Star this repo
-
-If this list saved you time, star it so other PMMs can find it.
-
-<div align="center">
-
-[![Star History](https://api.star-history.com/svg?repos=a692570/awesome-product-marketing&type=Date)](https://star-history.com/#a692570/awesome-product-marketing&Date)
-
-</div>
+- [Growth Unhinged](https://www.growthunhinged.com) - Kyle Poyar
+  SaaS pricing, PLG, and public company benchmarks from the most-cited pricing practitioner. His UBP analysis defined the usage-based pricing conversation.
+- [MKT1 Newsletter](https://newsletter.mkt1.co) - Emily Kramer
+  B2B startup marketing strategy and execution. 83K subscribers. Covers org design, annual planning, AI-enabled marketing. Emily led marketing at Asana and Carta.
+- [Dear Marketers](https://podcasts.apple.com/us/podcast/dear-marketers-with-emily-kramer-friends/id1794866629) - Emily Kramer, MKT1
+  B2B startup marketing advice podcast. Each episode answers a real marketer question on launches, org design, campaigns, and sales alignment.
+- [The Official SaaStr Podcast](https://podcasts.apple.com/us/podcast/saastr/id1089973241) - Jason Lemkin
+  Longest-running SaaS podcast. Founders, CROs, and CEOs who built the modern SaaS playbook. $0 to $100M ARR territory.
+- [The GTMnow Podcast](https://podcasts.apple.com/us/podcast/the-gtmnow-podcast/id1369291464) - GTMfund
+  Weekly interviews with top 1% GTM execs, VCs, and founders. Seed through Series B go-to-market strategy.
 
 ## Follow
 
