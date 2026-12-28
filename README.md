@@ -67,14 +67,8 @@ How AI changes the practice of product marketing itself: agent-friendly content,
   How Cursor/Claude Code agent-picks-the-SDK behavior breaks traditional dev-tool GTM (May 2026). The canonical piece on this shift.
 - [AI Coding Tool Marketing: How to Reach Developers in the Cursor and Copilot Era](https://business.daily.dev/resources/ai-coding-tool-marketing-how-to-reach-developers-cursor-copilot-era) - Daniela Torres, daily.dev
   How AI coding tools change dev marketing, with 2026 Cursor $2B ARR and Claude Code market share data.
-- [How to Optimize Your Content for AI Search Visibility (GEO / AEO)](https://www.lumar.io/blog/best-practice/how-to-optimize-your-content-for-ai-search-visibility-geo-aeo) - Lumar
-  GEO/AEO playbook for ChatGPT, Perplexity, Google AI Overviews with 26 expert contributors.
-- [Google's New AI Search Guide: AEO and GEO Are Still SEO](https://www.searchenginejournal.com/googles-new-ai-search-guide-calls-aeo-and-geo-still-seo/575026) - Search Engine Journal
-  Google's official position on AI search optimization and what tactics to ignore.
 - [Nine Emerging Developer Patterns for the AI Era](https://a16z.com/nine-emerging-developer-patterns-for-the-ai-era) - Yoko Li, a16z
   How AI changes developer behavior and what that means for dev marketing (May 2025).
-- [How to Build a Developer-Led GTM Strategy in 2026](https://hackmamba.io/developer-marketing/gtm-strategy-for-devtools) - Mohammed Tahir, Hackmamba
-  Hybrid GTM and modern B2D sales motions for 2026, including AI-native pipeline paths.
 - [How Marc Lou Made His Entire SaaS Readable by AI Agents](https://x.com/marclou/status/2076687096279171344) - Marc Lou, X
   Added 8,831 URLs to his sitemap, set text/plain content-type headers, and 24 hours later ChatGPT could fetch them. The new distribution surface is agent fetch, not human browse.
 - [The New PMM Stack: How AI Fits Across Research, Positioning, and GTM](https://www.productmarketingalliance.com/the-new-pmm-stack) - Jay Cameron, Product Marketing Alliance
@@ -167,8 +161,6 @@ Battle cards, decks, training, and the hard work of making reps say the right th
   Community and content for revenue teams. Rebranded from Sales Hacker in 2025.
 - [Competitive Battlecards 101: Product Overview Battlecard Template](https://klue.com/blog/competitive-battlecards-101-product-overview-battlecard) - Klue
   How to build the product overview battlecard with research from public sources and review sites.
-- [Emerging Developer Patterns for the AI Era](https://a16z.com/nine-emerging-developer-patterns-for-the-ai-era) - Yoko Li, a16z
-  Current a16z take on how AI changes developer behavior and what that means for dev marketing (May 2025).
 - [How GitHub Built a $7.5B Sales Machine](https://firstmark.medium.com/setting-up-your-sales-machine-565219192e64) - FirstMark
   Detailed sales machine case study on GitHub's transition from PLG to enterprise, post Microsoft acquisition.
 - [Introducing Enterprise Sales to a Product-Led Growth Organization](https://www.bvp.com/atlas/introducing-enterprise-sales-to-a-product-led-growth-organization) - Bessemer
@@ -212,8 +204,6 @@ Battle cards, decks, training, and the hard work of making reps say the right th
 
 - [Reforge Programs](https://www.reforge.com) - Reforge
   Growth, retention, and PMM tracks built by operators.
-- [Elena Verna's B2B Growth Content](https://www.elenaverna.com) - Elena Verna
-  Growth and B2B PLG thinking from one of the sharpest operators in the field.
 - [The B2B Marketing Lab](https://www.drift.com/blog) - Drift
   Conversational marketing and pipeline thinking.
 - [The Racecar Growth Framework](https://www.reforge.com/blog/racecar-growth-framework) - Reforge
@@ -226,8 +216,6 @@ Battle cards, decks, training, and the hard work of making reps say the right th
   Definitive benchmarking report on cloud growth to $100M ARR. The reference for SaaS growth ratios PMMs use in board decks.
 - [Community-Led Growth: The Product-Led Growth Expansion Pack](https://corinneriley.medium.com/community-led-growth-the-product-led-growth-expansion-pack-b474ab9a7940) - Corinne Riley
   Canonical CLG article that names community-led growth as the next expansion of PLG.
-- [AI Coding Tool Marketing: How to Reach Developers in the Cursor and Copilot Era](https://business.daily.dev/resources/ai-coding-tool-marketing-how-to-reach-developers-cursor-copilot-era) - Daniela Torres, daily.dev
-  How AI coding tools change dev marketing, with 2026 Cursor $2B ARR and Claude Code market share data.
 - [Tokenmaxxing: How Top Builders Use AI To Do The Work Of 400 Engineers](https://www.ycombinator.com/library/Pa-tokenmaxxing-how-top-builders-use-ai-to-do-the-work-of-400-engineers) - Y Combinator
   YC practitioner writeup on how top builders use AI to multiply output. Cited in Lenny's podcast with Anthropic's Dianne Penn as the framing for how AI reshapes the dev team and the dev buyer.
 - [Building in Public: What to Share at Which Stage of Your Journey](https://thebootstrappedfounder.com/building-in-public-what-to-share-at-which-stage-of-your-journey/) - Arvid Kahl, The Bootstrapped Founder
@@ -290,16 +278,12 @@ Marketing to people who hate marketing.
   DevRel measurement framework from an Auth0/Okta DevRel practitioner (updated June 2025).
 - [The Developer-Led Landscape (8th Edition)](https://tylerjewell.substack.com/p/developer-led-landscape-software) - Tyler Jewell
   Map of 1,500+ developer-led companies and their GTM patterns (July 2023, latest edition).
-- [State of Developer Relations (2024 Report)](https://www.stateofdeveloperrelations.com/2024devrelreport) - DevRel.Agency
-  11th annual practitioner survey of DevRel programs with budget, headcount, and metric benchmarks. The only systematic data source on DevRel salaries and structure.
-- [The GTM for Developer Tools Is Breaking in Two Places at Once](https://newsletter.thelongcommit.com/p/the-gtm-for-developer-tools-is-breaking) - Juan Cruz Martinez, The Long Commit
-  How Cursor/Claude Code agent-picks-the-SDK behavior breaks traditional dev-tool GTM (May 2026).
 - [What Claude Code Actually Chooses](https://amplifying.ai/research/claude-code-picks/report) - Amplifying
   Data report on which tools Claude Code picks across 20 categories. Agents build, not buy, in 12 of 20 categories. The competitive intel layer for the agent-picks-the-SDK problem.
 - [Agent Journey Map: Designing Software for AI Agents](https://www.leoniemonigatti.com/blog/agent-experience.html) - Leonie Monigatti
   First practitioner framework for Agent Experience (AX). Five-stage journey map: Discover, Evaluate, Onboard, Integrate, Advocate. Extends DX thinking to when the user is an AI agent (March 2026).
 - [How to Build a Developer-Led GTM Strategy in 2026](https://hackmamba.io/developer-marketing/gtm-strategy-for-devtools) - Mohammed Tahir, Hackmamba
-  Hybrid GTM and modern B2D sales motions for 2026.
+  Hybrid GTM and modern B2D sales motions for 2026, including AI-native pipeline paths.
 - [Building Vibrant Developer Communities](https://www.heavybit.com/library/blog/building-vibrant-developer-communities/) - Heavybit
   Panel of DevRel experts on building and maintaining active developer communities.
 
@@ -340,8 +324,6 @@ The tools that show up again and again in working PMM stacks.
 - [Highspot](https://www.highspot.com) - sales enablement content management
 - [Seismic](https://seismic.com) - sales enablement at scale
 - [Gong](https://www.gong.io) - call intelligence, win/loss data
-- [Klue](https://www.klue.com) - competitive enablement
-- [Crayon](https://www.crayon.co) - competitive intelligence
 - [Ahrefs](https://ahrefs.com) - SEO and content research
 - [SEMrush](https://www.semrush.com) - competitive SEO and ad research
 - [Google Ads](https://ads.google.com) - paid search and display
@@ -437,7 +419,7 @@ Data sources for understanding developer audiences, tools, and trends.
 - [DORA State of DevOps Report](https://dora.dev) - Google
   Annual research on DevOps practices, team performance, and software delivery metrics.
 - [State of Developer Relations (2024 Report)](https://www.stateofdeveloperrelations.com/2024devrelreport) - DevRel.Agency
-  11th annual practitioner survey of DevRel programs with budget, headcount, and metric benchmarks.
+  11th annual practitioner survey of DevRel programs with budget, headcount, and metric benchmarks. The only systematic data source on DevRel salaries and structure.
 - [State of CSS](https://stateofcss.com) - Sacha Greif and contributors
   Annual survey on CSS features, tooling, and developer preferences.
 
@@ -625,8 +607,6 @@ Public marketing handbooks from developer-focused companies. The best way to lea
   The largest PMM community. Templates, certifications, Slack.
 - [Lenny's Newsletter](https://www.lennysnewsletter.com) - Lenny Rachitsky
   The newsletter product and growth people actually open.
-- [Reforge](https://www.reforge.com) - Reforge
-  Operator-built programs. PMM track is strong.
 - [Pavilion](https://www.pavilion.com) - Pavilion
   Revenue and GTM community.
 - [MarketingProfs](https://www.marketingprofs.com) - MarketingProfs
@@ -635,10 +615,8 @@ Public marketing handbooks from developer-focused companies. The best way to lea
   Operator interviews, consistently high quality.
 - [a16z Blog](https://a16z.com) - Andreessen Horowitz
   Market framing and future-facing takes.
-- [Drift Blog](https://www.drift.com/blog) - Drift
-  Conversational marketing and pipeline.
 - [Elena Verna](https://www.elenaverna.com) - Elena Verna
-  B2B growth and PLG.
+  Growth and B2B PLG thinking from one of the sharpest operators in the field.
 - [DevRel Collective (Slack)](https://devrelcollective.fun/) - DevRel Collective
   Long-running DevRel Slack community. Open source tools list curated by the community.
 - [Write the Docs](https://www.writethedocs.org/) - Write the Docs
