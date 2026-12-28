@@ -41,7 +41,7 @@ Thanks for considering a contribution. This list is opinionated on purpose. The 
 
 ## Review process
 
-PRs are reviewed within 7 days. If a PR is not accepted, you will get a reason. If it is accepted, it may be edited for formatting or tone before merge.
+If a PR is not accepted, you will get a reason. If it is accepted, it may be edited for formatting or tone before merge.
 
 ## Maintenance
 
