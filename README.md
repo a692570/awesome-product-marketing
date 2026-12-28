@@ -204,8 +204,6 @@ Battle cards, decks, training, and the hard work of making reps say the right th
 
 - [Reforge Programs](https://www.reforge.com) - Reforge
   Growth, retention, and PMM tracks built by operators.
-- [The B2B Marketing Lab](https://www.drift.com/blog) - Drift
-  Conversational marketing and pipeline thinking.
 - [The Racecar Growth Framework](https://www.reforge.com/blog/racecar-growth-framework) - Reforge
   Brian Balfour's growth model framework: growth engines, turbo boosts, lubricants, and fuel.
 - [How to Build a Product-Led Growth Strategy](https://productled.com/blog/product-led-growth-strategy-playbook/) - Wes Bush, ProductLed
@@ -223,7 +221,6 @@ Battle cards, decks, training, and the hard work of making reps say the right th
 
 ## Customer Evidence & Stories
 
-- [The Anatomy of a Great Customer Story](https://www.drift.com/blog/customer-story) - Drift
 - [G2 Case Studies & Reviews](https://www.g2.com/categories) - G2
   Largest repository of real customer reviews. Mine for proof points and competitive intel.
 - [From Open-Source to Enterprise: How Vercel Built a Product-Led Motion on top of NextJS](https://www.decibel.vc/content/from-open-source-to-enterprise-how-vercel-built-a-product-led-motion) - Decibel VC
