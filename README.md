@@ -250,6 +250,8 @@ Battle cards, decks, training, and the hard work of making reps say the right th
   The definitive guide to pricing AI products: usage-based, outcome-based, token-based, hybrid, and agent pricing. Copilot vs Agent vs AI-enabled Service pricing models. The reference for any PMM pricing an AI product.
 - [Pricing-change verification checklist](https://evidentsignal.com/downloads/pricing-change-verification-checklist.md) - EvidentSignal
   A manual checklist for comparing billing cadence, included usage, customer eligibility and dated evidence before reporting a competitor pricing change. Helps PMMs distinguish changes to the offer from changes to its display.
+- [Lean High-ARPU Micro-SaaS Case Studies](https://earlylore.com/blog/lean-high-arpu-micro-saas-case-studies-under-10k-visits) - EarlyLore
+  Compares four SaaS pricing units, from workspaces to locations. Use the examples to check whether the bill grows with the value a customer gets.
 
 ## Developer Marketing
 
