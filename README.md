@@ -354,6 +354,8 @@ The tools that show up again and again in working PMM stacks.
   Curated list of AI agent skills with automated daily testing and rating. Covers marketing, coding, research, and productivity skills.
 - [Best Marketing Skills GitHub Repos 2026](https://www.hyperfx.ai/blog/best-marketing-skills-github-repos-2026) - HyperFX
   Operator-grade comparison of 8 marketing skill repos for AI agents, ranked by coverage, install count, and Claude Code / Cursor / Codex compatibility.
+- [AlphaDrama](https://www.getalphadrama.com/ai-commerce-video-studio) - AlphaDrama
+  AI commerce video & short-drama studio with a hosted remote MCP server (0-credit ad-compliance auditing, 80+ commerce templates, packaging text verification, up to 2K export).
 
 ### Developer Advertising Platforms
 
